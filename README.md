@@ -73,7 +73,9 @@ Gérer les données de l'application
 Assurer l'authentification des utilisateurs
 
 Exposer des API REST
+
 remarque :
+
 2.1. Configuration de la base de données
 
 Démarrer MySQL et créer la base de données suivante :
