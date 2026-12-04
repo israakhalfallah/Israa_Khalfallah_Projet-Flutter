@@ -37,12 +37,11 @@ lib/
 
 ```bash
 cd my_app
-flutter pub get
-flutter run -d chrome
+flutter run -d Edge
 ```
 
 3. Exécuter les tests automatisés :
 
 ```bash
-flutter test
+flutter run 
 ```
