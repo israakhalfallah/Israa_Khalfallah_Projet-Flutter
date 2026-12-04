@@ -1,3 +1,5 @@
+Israa Khalfallah _ DSI31
+
 CinéTrack – Projets Flutter et SOA
 
 À propos du dépôt
@@ -10,7 +12,7 @@ Projets
 
 1. CinéTrack – Application Flutter
 
-Dossier : CinéTrack_Project/my_app
+Dossier : my_app
 
 CinéTrack est une application mobile conçue pour permettre aux utilisateurs de découvrir des films et des séries télévisées et de gérer leurs listes de visionnage personnelles.
 
@@ -39,6 +41,8 @@ Gestion des favoris et des listes de visionnage
 Suivi des contenus déjà regardés
 
 Consultation des statistiques
+
+
 
 2. Cinema Infinity – Backend Spring Boot / SOA
 
@@ -70,7 +74,7 @@ Assurer l'authentification des utilisateurs
 
 Exposer des API REST
 remarque :
-1. Configuration de la base de données
+2.1. Configuration de la base de données
 
 Démarrer MySQL et créer la base de données suivante :
 
@@ -84,7 +88,7 @@ spring.datasource.password=
 
 Adapter le nom d'utilisateur et le mot de passe selon la configuration MySQL locale.
 
-2. Configuration de la clé secrète JWT
+2.2. Configuration de la clé secrète JWT
 
 Pour des raisons de sécurité, la clé JWT n'est pas enregistrée dans le dépôt GitHub.
 
@@ -104,14 +108,13 @@ Remplacer ${JWT_SECRET} par la clé générée à l'étape précédente.
 
 Important : garder cette fenêtre CMD ouverte pour conserver la variable d'environnement.
 
-3. Lancement du backend
+2.3. Lancement du backend
 
 Structure du dépôt
 
 Israa_Khalfallah_Projet-Flutter/
 │
-├── CinéTrack_Project/
-│   └── my_app/
+├── my_app/
 │
 ├── cinema_infinity/
 │
@@ -119,4 +122,4 @@ Israa_Khalfallah_Projet-Flutter/
 
 Projet académique
 
-Étudiante : Israa Khalfallah
+Étudiante : Israa Khalfallah _DSI31
