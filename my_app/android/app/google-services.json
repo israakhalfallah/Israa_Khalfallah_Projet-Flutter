@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787482466904",
+    "project_id": "cinetrack-1a299",
+    "storage_bucket": "cinetrack-1a299.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787482466904:android:7fa282c765ce1141bdc82d",
+        "android_client_info": {
+          "package_name": "com.cinetrack.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzJwatDz-SqgChWA0655-r4MjQ6wwI9q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
