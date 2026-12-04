@@ -69,6 +69,42 @@ Gérer les données de l'application
 Assurer l'authentification des utilisateurs
 
 Exposer des API REST
+remarque :
+1. Configuration de la base de données
+
+Démarrer MySQL et créer la base de données suivante :
+
+CREATE DATABASE cinema_infinity;
+
+Vérifier les paramètres de connexion dans src/main/resources/application.properties :
+
+spring.datasource.url=jdbc:mysql://localhost:3306/cinema_infinity?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=
+
+Adapter le nom d'utilisateur et le mot de passe selon la configuration MySQL locale.
+
+2. Configuration de la clé secrète JWT
+
+Pour des raisons de sécurité, la clé JWT n'est pas enregistrée dans le dépôt GitHub.
+
+Dans le fichier application.properties, la configuration est :
+
+jwt.secret=${JWT_SECRET}
+
+Ouvrir CMD dans le dossier du projet cinema-infinity, puis générer une clé secrète aléatoire avec cette commande :
+
+powershell -NoProfile -Command "$rng = [System.Security.Cryptography.RandomNumberGenerator]::Create(); $bytes = New-Object byte[] 32; $rng.GetBytes($bytes); [Convert]::ToBase64String($bytes)"
+
+Copier la clé générée, puis définir la variable d'environnement dans la même fenêtre CMD :
+
+set "JWT_SECRET=${JWT_SECRET}"
+
+Remplacer ${JWT_SECRET} par la clé générée à l'étape précédente.
+
+Important : garder cette fenêtre CMD ouverte pour conserver la variable d'environnement.
+
+3. Lancement du backend
 
 Structure du dépôt
 
